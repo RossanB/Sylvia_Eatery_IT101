@@ -11,6 +11,14 @@ Sylvia’s Eatery helps the owner see what needs restocking and which shifts nee
 
 **For evaluators** — The screenshots below show both Android dashboards using synthetic shop records. The browser preview runs locally. The Android workflows require a local backend and enrolled devices.
 
+## Project Objectives
+
+- Help staff find selling prices quickly and help the owner identify products that need restocking.
+- Keep inventory records accurate by tracking deliveries, physical counts, damage and spoilage.
+- Replace paper attendance logs with shift and break records that the administrator can review and confirm.
+- Make frequent tasks easy to find through role-specific dashboards, consistent navigation and clearly labeled actions.
+- Let employees record attendance and stock counts during connection interruptions and synchronize them when connectivity returns.
+
 ## Application showcase
 
 Screenshots captured from the Redesign 1.4 demonstration recordings using synthetic data.
@@ -40,6 +48,18 @@ Screenshots captured from the Redesign 1.4 demonstration recordings using synthe
 4. Marites sees the confirmed shift after synchronization.
 
 Employee attendance and stock counts can wait for sync. Receiving, damage and spoilage require a connection.
+
+## Technologies and Tools Used
+
+| Area | Technologies and tools | How the project uses them |
+| --- | --- | --- |
+| User interface | Next.js, React, TypeScript, Tailwind CSS, Lucide | Build the administrator and employee screens with shared components, styles and icons. |
+| Android app | Capacitor, Android Studio, Android SDK, JDK 21 | Package the web interface as an Android app and test both roles on emulators. |
+| On-device storage | SQLite | Keep local records and queue supported offline actions for synchronization. |
+| Backend | Supabase Auth, PostgreSQL | Authenticate users, enforce access rules and store shared inventory and attendance records. |
+| Local development | Node.js, npm, Docker Desktop, Supabase CLI | Install dependencies, build the app and run the local demonstration backend. |
+| Windows kiosk | Node.js, better-sqlite3, Drizzle ORM | Run the kiosk’s local service and manage its SQLite database. |
+| Quality checks | ESLint, TypeScript, Vitest, Playwright | Check code and types, run unit tests and verify browser workflows. |
 
 ## Run the browser preview
 
