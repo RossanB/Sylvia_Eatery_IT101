@@ -1,0 +1,38 @@
+Item 6.1 demonstration photograph sources
+Updated 2026-12-27
+Open Food Facts images are CC BY-SA 4.0. Attribute Open Food Facts contributors and keep share-alike terms when redistributing those files.
+Processed files keep the same license as the source photograph.
+
+MAPPED	Lucky Me Pancit Canton Original	lucky-me-original.png	https://world.openfoodfacts.org/product/4807770273704	https://images.openfoodfacts.org/images/products/480/777/027/3704/front_fr.20.400.jpg	CC BY-SA 4.0	Open Food Facts contributors	replaced the cropped existing fixture with a complete pack shot; yellow background retained after removal damaged the pack; fitted to 512x512 canvas
+MAPPED	Argentina Corned Beef 150g	argentina-corned-beef-150g.png	https://world.openfoodfacts.org/product/0748485800431	https://images.openfoodfacts.org/images/products/074/848/580/0431/front_en.28.400.jpg	CC BY-SA 4.0	Open Food Facts contributors	plain background removed; 512x512 transparent canvas
+MAPPED	Mega Sardines in Tomato Sauce 155g	mega-sardines-155g.png	https://world.openfoodfacts.org/product/4806504710119	https://images.openfoodfacts.org/images/products/480/650/471/0119/front_en.27.400.jpg	CC BY-SA 4.0	Open Food Facts contributors	plain background removed; 512x512 transparent canvas
+MAPPED	Piattos Cheese 40g	piattos-cheese-40g.png	https://world.openfoodfacts.org/product/4800016644801	https://images.openfoodfacts.org/images/products/480/001/664/4801/front_en.56.400.jpg	CC BY-SA 4.0	Open Food Facts contributors	source pack is labeled 40g / 1.41 oz on the inspected image; white background removed
+MAPPED	Datu Puti Vinegar 1L	datu-puti-vinegar-1l.png	https://world.openfoodfacts.org/product/4801668100141	https://images.openfoodfacts.org/images/products/480/166/810/0141/front_en.3.400.jpg	CC BY-SA 4.0	Open Food Facts contributors	wood background retained after removal damaged the bottle; fitted to 512x512 canvas
+MAPPED	Nissin Cup Noodles Seafood 40g	nissin-cup-noodles-seafood-40g.png	https://world.openfoodfacts.org/product/4800016552113	https://images.openfoodfacts.org/images/products/480/001/655/2113/front_en.52.400.jpg	CC BY-SA 4.0	Open Food Facts contributors	background removal damaged the white lid, so the original pack shot was kept and fitted to canvas
+MAPPED	Century Tuna Flakes 155g	century-tuna-flakes-155g.png	https://world.openfoodfacts.org/product/0074848510040	https://images.openfoodfacts.org/images/products/007/484/851/0040/front_en.4.400.jpg	CC BY-SA 4.0	Open Food Facts contributors	Flakes in Oil 155g; plain background removed
+
+UNMAPPED	Alaska Evaporada 370ml	the available licensed can photograph is labeled 360mL; catalog size stays 370ml
+UNMAPPED	Kopiko Black 30g	existing local fixture has no recorded source, attribution, or reuse license
+UNMAPPED	555 Sardines Spanish Style 155g	existing local fixture has no recorded source, attribution, or reuse license
+UNMAPPED	Silver Swan Soy Sauce 1L	existing local fixture has no recorded source, attribution, or reuse license
+UNMAPPED	Payless Instant Mami Beef	available photographs showed a hand, watermark, and surrounding products
+UNMAPPED	Golden Fiesta cooking oil 1L	Open Food Facts bottle photograph was cropped at the base
+UNMAPPED	UFC Banana Catsup 320g	Open Food Facts photograph showed two bottles on a rack
+UNMAPPED	Skyflakes Crackers 25g	licensed candidates were a 10-pack box, garlic flavor, a hand-held 100g pack, or an unpackaged cracker
+UNMAPPED	Royal Tru-Orange 500ml	licensed candidates were smaller bottles, a hand-held bottle, or the back of bottles on a shelf
+
+MISSING	C2 Green Tea 500ml	licensed candidates were apple or lemon variants, an empty bottle, or unrelated packaging
+MISSING	Bear Brand Adult Plus 33g	licensed candidates showed a hand or a different Bear Brand variant
+MISSING	Magic Flakes 28g	licensed candidates showed hands, cropped packaging, or a different flavor
+MISSING	Sinandomeng rice 1kg	licensed candidates showed a store shelf and price tag
+MISSING	Golden Fiesta cooking oil 1L	no complete licensed 1L pack shot found
+MISSING	UFC Banana Catsup 320g	no single-bottle licensed pack shot found
+MISSING	Skyflakes Crackers 25g	no complete original 25g single-pack shot found
+MISSING	Royal Tru-Orange 500ml	no complete 500ml front pack shot found
+MISSING	Payless Instant Mami Beef	no complete pack shot without a hand or watermark found
+MISSING	Alaska Evaporada 370ml	no accurate permitted 370ml pack shot found
+MISSING	Kopiko Black 30g	no bundled photograph with resolved reuse permission
+MISSING	555 Sardines Spanish Style 155g	no bundled photograph with resolved reuse permission
+MISSING	Silver Swan Soy Sauce 1L	no bundled photograph with resolved reuse permission
+
+Unmapped products keep the category mark.

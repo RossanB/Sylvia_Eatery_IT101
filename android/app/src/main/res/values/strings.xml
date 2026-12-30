@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sylvia Feasibility</string>
+    <string name="title_activity_main">Sylvia Feasibility</string>
+    <string name="package_name">ph.sylvias.eatery.feasibility</string>
+    <string name="custom_url_scheme">ph.sylvias.eatery.feasibility</string>
+</resources>
